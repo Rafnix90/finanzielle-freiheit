@@ -1,0 +1,2 @@
+# finanzielle-freiheit
+Financial Independence
